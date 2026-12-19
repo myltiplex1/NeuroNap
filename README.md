@@ -11,7 +11,7 @@ Built with **Python** and **Gradio**, it uses **YASA** for sleep stage classific
   Processes raw EEG CSV files using **bandpass** and **notch filters** to remove noise and artifacts, ensuring clean, reliable signal data.
 
 - **Sleep Stage Classification:**  
-  Utilizes **YASA** (Yet Another Sleep Analysis) to automatically classify sleep stages — **W, N1, N2, N3, and REM** — and compute essential sleep metrics such as **Total Sleep Time (TST)**, **Sleep Efficiency (SE)**, and **Wake After Sleep Onset (WASO)**.
+  Utilizes **YASA** (Yet Another Sleep Analysis) to automatically classify sleep stages (**W, N1, N2, N3 and REM**) and compute essential sleep metrics such as **Total Sleep Time (TST)**, **Sleep Efficiency (SE)**, and **Wake After Sleep Onset (WASO)**.
 
 - **Clustering:**  
   Applies **Hidden Markov Models (HMM)** to cluster EEG-derived features, revealing latent patterns and transitions across sleep stages.
@@ -35,7 +35,7 @@ Built with **Python** and **Gradio**, it uses **YASA** for sleep stage classific
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/NeuroNap.git
+git clone https://github.com/myltiplex1/NeuroNap.git
 cd NeuroNap
 
 # Create a virtual environment
@@ -62,6 +62,12 @@ Before running the app, generate embeddings from your knowledge PDFs:
 python rag.py
 ```
 Place relevant research papers or notes in the knowledge/ folder before running the above command.
+
+**Knowledge sources**
+
+The `knowledge/` folder includes *The Science of Sleep* by Sheryl Shook (Kapiʻolani Community College, 2022), an open textbook released under the [Creative Commons Attribution 4.0 licence](https://creativecommons.org/licenses/by/4.0/). The original is available from the [University of Hawaiʻi library](https://dspace.lib.hawaii.edu/items/6bd64234-283e-4808-83fb-6c3e3726abe9).
+
+The original setup also used *EEG Signal Processing* by Saeid Sanei and Jonathan Chambers (Wiley, 2007). That book is not included here because of copyright. If you have access to it, add the PDF to `knowledge/` before running `python rag.py`.
 
 🖥️ **Usage**
 
